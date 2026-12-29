@@ -20,7 +20,7 @@ export interface PluginPackageManifest {
 
 export const PLUGIN_MANIFEST: PluginPackageManifest = Object.freeze({
   packageName: '@askkim/pedigree-feed',
-  version: '0.1.0-alpha.2',
+  version: '0.1.0-alpha.3',
   moduleId: 'feed',
   kind: 'route-cluster',
   title: 'Feed & Biosecurity Ledger Plugin',
