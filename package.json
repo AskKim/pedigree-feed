@@ -1,6 +1,6 @@
 {
   "name": "@askkim/pedigree-feed",
-  "version": "0.1.0-alpha.3",
+  "version": "0.1.0-alpha.4",
   "private": false,
   "description": "Feed inventory, allocations, biosecurity, recall exposure, and manufacturer directory plugin for The Free Pedigree Project.",
   "license": "AGPL-3.0-or-later",
@@ -37,6 +37,18 @@
     "./feedInventory": {
       "types": "./src/feedInventory.ts",
       "import": "./src/feedInventory.ts"
+    },
+    "./FeedLedgerScreen": {
+      "types": "./src/FeedLedgerScreen.tsx",
+      "import": "./src/FeedLedgerScreen.tsx"
+    },
+    "./useFeedLedgerBindings": {
+      "types": "./src/feed-ledger/useFeedLedgerBindings.tsx",
+      "import": "./src/feed-ledger/useFeedLedgerBindings.tsx"
+    },
+    "./feedLedgerTypes": {
+      "types": "./src/feed-ledger/feedLedgerTypes.ts",
+      "import": "./src/feed-ledger/feedLedgerTypes.ts"
     }
   },
   "files": [
@@ -59,7 +71,7 @@
     "react": ">=18.0.0",
     "react-dom": ">=18.0.0",
     "lucide-react": ">=0.400.0",
-    "@askkim/pedigree-host": ">=0.1.0-alpha.2",
+    "@askkim/pedigree-host": ">=0.1.0-alpha.11",
     "@askkim/offline-pwa-engine": ">=0.1.0-alpha.5"
   },
   "devDependencies": {
