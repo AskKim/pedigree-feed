@@ -23,7 +23,7 @@ import type {
   FeedAllocation,
   FeedBatch,
 } from '@askkim/pedigree-host/domain/models';
-import { DialogScrollBody } from '@askkim/pedigree-host/components/DialogShell';
+import { DialogScrollBody } from '@askkim/pedigree-host/components/DialogShell.tsx';
 import { usePedigreeHostUi } from '@askkim/pedigree-host/ui';
 
 interface FeedRecallExposureModalProps {

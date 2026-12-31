@@ -25,7 +25,7 @@ import {
   todayDateIso,
 } from '@askkim/pedigree-host/domain/models';
 import { SLUG_NON_ALNUM_PATTERN, foldSearchText } from '@askkim/pedigree-host/domain/inputSanitization';
-import { copyTextWithFallback, downloadTextFile } from '@askkim/pedigree-host/utils/webFileActions';
+import { copyTextWithFallback, downloadTextFile } from '@askkim/pedigree-host/utils/webFileActions.ts';
 import type { BatchFilter } from './feedLedgerTypes';
 
 export type FeedDirectoryFilter = FeedDirectoryCategory | 'all';

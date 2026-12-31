@@ -50,6 +50,7 @@ export interface FeedLedgerScreenProps {
   }) => Promise<{ purgedCount: number; reclaimedBytes: number }>;
   onUpdateSettings: (patch: Partial<WorkspaceSettings>, options?: { silent?: boolean }) => void;
   onLoadFullTagPhoto?: (batchId: string) => Promise<string | null>;
+  captureFeedTagWithPreCompressionOcr?: (file: File, onProgress?: (stage: string, pct: number) => void) => Promise<import("./useFeedLedgerBindings").FeedTagCaptureResult>;
 }
 
 export type FeedLedgerTab = 'inventory' | 'allocations' | 'biosecurity';
