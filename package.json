@@ -1,6 +1,6 @@
 {
   "name": "@askkim/pedigree-feed",
-  "version": "0.1.0-alpha.5",
+  "version": "0.1.0-alpha.6",
   "private": false,
   "description": "Feed inventory, allocations, biosecurity, recall exposure, and manufacturer directory plugin for The Free Pedigree Project.",
   "license": "AGPL-3.0-or-later",
@@ -41,6 +41,14 @@
     "./FeedLedgerScreen": {
       "types": "./src/FeedLedgerScreen.tsx",
       "import": "./src/FeedLedgerScreen.tsx"
+    },
+    "./FeedRunListSheet": {
+      "types": "./src/FeedRunListSheet.tsx",
+      "import": "./src/FeedRunListSheet.tsx"
+    },
+    "./feedShoppingList": {
+      "types": "./src/feedShoppingList.ts",
+      "import": "./src/feedShoppingList.ts"
     },
     "./useFeedLedgerBindings": {
       "types": "./src/feed-ledger/useFeedLedgerBindings.tsx",
